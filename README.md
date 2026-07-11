@@ -5,11 +5,12 @@ This project gave me a strong foundation in React and helped me understand how R
 moving on to more advanced concepts like props, state, and hooks.**
 <br/>
 <br/>
-📺 Learning Resource: https://www.youtube.com/watch?v=bMknfKXIFA8
+**Learning Resource**: https://www.youtube.com/watch?v=bMknfKXIFA8
 <br/>
-⏱️ Covered Time Span: 00:00:00 – 02:42:30 (Static React Webpage section)
+**Covered Time Span**: 00:00:00 – 02:42:30 (Static React Webpage section)
 <br/>
 <hr/>
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/46385a7e-1146-4eaa-82b5-f354daec3d2a" />
 
 Concepts Learned
 ---
